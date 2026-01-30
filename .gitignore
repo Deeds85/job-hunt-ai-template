@@ -1,0 +1,21 @@
+# Ignore actual application materials (keep these private)
+**/Application/
+**/Applications/
+
+# Ignore job description files (may contain proprietary content)
+*.txt
+!README.txt
+
+# Ignore generated PDFs (regenerate from HTML)
+*.pdf
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak

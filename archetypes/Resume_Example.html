@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        /*
+         * Resume Template Styles
+         * Optimized for print and PDF generation
+         */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 9.5pt;
+            line-height: 1.3;
+            color: #333;
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 0.4in 0.5in;
+        }
+
+        h1 {
+            font-size: 20pt;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 2px;
+        }
+
+        .contact-info {
+            font-size: 9pt;
+            color: #555;
+            margin-bottom: 6px;
+        }
+
+        .contact-info a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        h2.title {
+            font-size: 12pt;
+            font-weight: 600;
+            color: #2c5282;
+            margin-bottom: 4px;
+        }
+
+        .summary {
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #ddd;
+            margin: 8px 0;
+        }
+
+        h2 {
+            font-size: 10pt;
+            font-weight: 700;
+            color: #1a1a1a;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+            padding-bottom: 2px;
+            border-bottom: 2px solid #2c5282;
+            page-break-after: avoid;
+        }
+
+        .job {
+            margin-bottom: 10px;
+            page-break-inside: avoid;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 1px;
+        }
+
+        .job-title {
+            font-size: 10pt;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+        .job-date {
+            font-size: 9pt;
+            color: #555;
+            font-weight: 400;
+        }
+
+        .job-company-location {
+            font-size: 9pt;
+            color: #555;
+            margin-bottom: 3px;
+        }
+
+        .sub-role {
+            font-size: 9pt;
+            font-style: italic;
+            color: #555;
+            margin-top: 6px;
+            margin-bottom: 2px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li {
+            position: relative;
+            padding-left: 12px;
+            margin-bottom: 2px;
+            text-align: justify;
+        }
+
+        li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #2c5282;
+        }
+
+        .skills-section {
+            margin-bottom: 6px;
+        }
+
+        .skill-category {
+            margin-bottom: 3px;
+        }
+
+        .skill-label {
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+        .certifications ul, .education ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .certifications li::before, .education li::before {
+            content: none;
+        }
+
+        .certifications li, .education li {
+            padding-left: 0;
+            margin-bottom: 2px;
+        }
+
+        /* Use this class to force a page break before a section */
+        .page-break {
+            page-break-before: always;
+        }
+
+        @media print {
+            body {
+                padding: 0.35in 0.5in;
+                font-size: 9.5pt;
+            }
+
+            h2 {
+                page-break-after: avoid;
+            }
+
+            .job {
+                page-break-inside: avoid;
+            }
+
+            .skills-section, .certifications, .education {
+                page-break-inside: avoid;
+            }
+
+            .page-break {
+                page-break-before: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>[YOUR NAME]</h1>
+        <div class="contact-info">
+            [City, State] | [Phone] | [Email] | <a href="[LinkedIn URL]">[linkedin.com/in/yourname]</a>
+        </div>
+        <!--
+            ARCHETYPE TITLE: Customize this for each archetype
+            Examples:
+            - "Senior Product Manager | AI Products & Data-Driven Growth"
+            - "Senior Product Manager | 0→1 Products & Platform Integrations"
+            - "Senior Product Manager | B2B Growth & Experimentation"
+        -->
+        <h2 class="title">[Your Title] | [Archetype Focus 1] & [Archetype Focus 2]</h2>
+        <p class="summary">
+            <!--
+                SUMMARY: 2-3 sentences tailored to this archetype.
+                Emphasize the skills and experience most relevant to roles this archetype targets.
+            -->
+            [Summary paragraph tailored to this archetype's target roles. Include years of experience, key strengths, and what makes you effective in these types of roles.]
+        </p>
+    </header>
+
+    <hr>
+
+    <section>
+        <h2>Work Experience</h2>
+
+        <!--
+            JOB ORDER: Arrange jobs strategically for each archetype.
+            - Most relevant role first (may not be most recent)
+            - Emphasize bullets that match the archetype's focus
+        -->
+
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">[Job Title]</span>
+                <span class="job-date">[Start Date] - [End Date]</span>
+            </div>
+            <div class="job-company-location">[Company Name] | [Location]</div>
+            <ul>
+                <!--
+                    BULLETS: Lead with bolded metric + action.
+                    Format: "<strong>Achieved [metric]</strong> by [action]"
+                -->
+                <li><strong>[Achieved X metric/outcome]</strong> by [specific action you took]</li>
+                <li><strong>[Delivered Y result]</strong> through [approach or method]</li>
+                <li>[Additional context or supporting achievement]</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">[Job Title]</span>
+                <span class="job-date">[Start Date] - [End Date]</span>
+            </div>
+            <div class="job-company-location">[Company Name] | [Location]</div>
+            <ul>
+                <li><strong>[Achieved X metric/outcome]</strong> by [specific action]</li>
+                <li><strong>[Delivered Y result]</strong> through [approach]</li>
+                <li>[Supporting detail]</li>
+            </ul>
+        </div>
+
+        <!-- Add .page-break class to force this job to start on page 2 if needed -->
+        <div class="job">
+            <div class="job-header">
+                <span class="job-title">[Job Title]</span>
+                <span class="job-date">[Start Date] - [End Date]</span>
+            </div>
+            <div class="job-company-location">[Company Name] | [Location]</div>
+
+            <!-- Use sub-roles for promotions within same company -->
+            <div class="sub-role">[Senior Title] ([Year] - [Year])</div>
+            <ul>
+                <li><strong>[Achievement]</strong> by [action]</li>
+                <li>[Supporting detail]</li>
+            </ul>
+
+            <div class="sub-role">[Junior Title] ([Year] - [Year])</div>
+            <ul>
+                <li><strong>[Achievement]</strong> by [action]</li>
+            </ul>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="skills-section">
+        <h2>Skills</h2>
+        <!--
+            SKILLS: Customize categories for each archetype.
+            Lead with the most relevant category for this archetype's target roles.
+        -->
+        <div class="skill-category">
+            <span class="skill-label">[Primary Category for Archetype]:</span> [Skill 1], [Skill 2], [Skill 3], [Skill 4]
+        </div>
+        <div class="skill-category">
+            <span class="skill-label">[Secondary Category]:</span> [Skill 1], [Skill 2], [Skill 3]
+        </div>
+        <div class="skill-category">
+            <span class="skill-label">[Tertiary Category]:</span> [Skill 1], [Skill 2], [Skill 3]
+        </div>
+        <div class="skill-category">
+            <span class="skill-label">Tools:</span> [Tool 1], [Tool 2], [Tool 3], [Tool 4], [Tool 5]
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="certifications">
+        <h2>Certifications</h2>
+        <ul>
+            <li><strong>[Certification Name]</strong> — [Issuing Organization]</li>
+            <li><strong>[Certification Name]</strong> — [Issuing Organization]</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section class="education">
+        <h2>Education</h2>
+        <ul>
+            <li><strong>[Degree]</strong> — [University] ([Year or "In Progress"])</li>
+            <li><strong>[Certificate/Diploma]</strong> — [Institution] ([Year])</li>
+        </ul>
+    </section>
+</body>
+</html>
